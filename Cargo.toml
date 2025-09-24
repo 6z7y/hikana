@@ -1,0 +1,9 @@
+[package]
+name = "hikana"
+version = "0.0.1"
+description = "quiz program for practicing Japanese"
+license = "GPL-3.0"
+repository = "https://github.com/6z7y/hikana"
+edition = "2024"
+
+[dependencies]
