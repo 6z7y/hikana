@@ -54,13 +54,15 @@ It means learning both scripts step by step with simple quizzes.
 
 ## Install
 
-Make sure you have [Rust](https://www.rust-lang.org/learn/get-started) installed on your system. Rust is a modern, fast, and safe programming language, and you’ll need it to build and run **Hikana**.
-
+Make sure you have [Rust](https://www.rust-lang.org/learn/get-started) installed.
 Clone the project and run:
 
 ```bash
 git clone https://github.com/yourname/hikana.git
 cd hikana
 make install
+
+# Run the program
+hikana
 ```
 
