@@ -58,7 +58,7 @@ Make sure you have [Rust](https://www.rust-lang.org/learn/get-started) installed
 Clone the project and run:
 
 ```bash
-git clone https://github.com/yourname/hikana.git
+git clone https://github.com/6z7y/hikana.git
 cd hikana
 make install
 
